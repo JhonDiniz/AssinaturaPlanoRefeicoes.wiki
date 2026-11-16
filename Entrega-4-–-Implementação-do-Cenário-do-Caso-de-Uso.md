@@ -7,7 +7,7 @@ Corrigimos tanto o Diagrama de Classes como o Diagrama de Sequência (encontram-
 
 ### Vídeo com a explicação do Código-fonte por meio do Diagramas UML
 
-![alt](url)
+https://github.com/user-attachments/assets/ff8f8e58-54bd-4eb8-93cb-45544854c22a
 
 ### Implementação em Java
 
