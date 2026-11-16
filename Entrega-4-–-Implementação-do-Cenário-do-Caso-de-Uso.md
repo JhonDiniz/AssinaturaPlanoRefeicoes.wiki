@@ -7,6 +7,8 @@ Corrigimos tanto o Diagrama de Classes como o Diagrama de Sequência (encontram-
 
 ### Vídeo com a explicação do Código-fonte por meio do Diagramas UML
 
+![alt](url)
 
+### Implementação em Java
 
-### Link do Projeto da Implementação em Java
+[Link do Projeto](https://github.com/JhonDiniz/AssinaturaPlanoRefeicoes)
